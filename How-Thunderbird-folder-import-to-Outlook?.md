@@ -1,5 +1,5 @@
 <p>How Thunderbird folder import to Outlook PST file format? I am using the Thunderbird application to manage my email activities and I stored my data in the Thunderbird Profile database. But now I want to save all data into MS Outlook PST format. Is there any solution through which I can export complete Thunderbird Profile data into PST format?</p>
-<p>**Solution**</p>
+<p>Solution</p>
 <p>Through the utilization of the **CubexSoft [Thunderbird to Outlook Converter](https://www.cubexsoft.com/thunderbird/outlook.html)** you can perform this process through some simple steps. This tool easily exports Thunderbird Profile data into Outlook PST format so that every user can easily get their Thunderbird data into PST file format along with all emails & attachments, contacts, and calendars.</p>
 <p>Thunderbird is one of the best email managing app which allows users to manage their email activity like receive emails, send emails, manage contacts, create events & tasks, etc. with advanced options and sections. Through the utilization of the automated tool, Thunderbird data can be stored in PST file format along with all elements without any error.</p>
 ## Features of Tool to Export Data from Thunderbird to Outlook PST Folder
