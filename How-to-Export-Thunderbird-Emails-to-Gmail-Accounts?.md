@@ -3,6 +3,7 @@ There are many users of the Thunderbird application who want to know how to [exp
 You will find the step by step process of the Thunderbird Converter solution through which you can easily get your Thunderbird emails into desired Gmail account through a user-friendly interface. Yes, you can follow the steps of this perfect software without getting help from professional users.
 
 **"Some Related Queries"**
+
 I am looking for the best solution to get Thunderbird emails in the Gmail application. Is this procedure can be done through any direct method? If yes, then please explain the complete procedure step by step.
 How can I view Thunderbird files in the cloud-based email application that is the Gmail account? I have lots of emails in my Thunderbird account, so please explain the process through which I can manage the whole database without any issue.
 
